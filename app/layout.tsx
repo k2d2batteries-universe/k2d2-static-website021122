@@ -27,6 +27,10 @@ const notoTamil = Noto_Sans_Tamil({
   preload: false,
 });
 
+const DEFAULT_TOKEN = "V28Aab-5uxHsXxtay416cSTKufvnqBZTy4-ivHsZYkM";
+const ENV_TOKEN = process.env.GOOGLE_SITE_VERIFICATION?.trim();
+const VERIFICATION_TOKEN = ENV_TOKEN && !ENV_TOKEN.endsWith(".html") ? ENV_TOKEN : DEFAULT_TOKEN;
+
 /* ─────────────── Search-engine layer shared by every page ─────────────── */
 // Each page (/ and /ta) adds its own title, description, canonical and hreflang in
 // src/lib/seo.js. Everything below applies to both languages.
@@ -35,10 +39,9 @@ export const metadata = {
   metadataBase: new URL(SITE_URL),
   applicationName: "K2D2 Batteries",
   category: "shopping",
-  // Set GOOGLE_SITE_VERIFICATION in Vercel to the token Search Console gives you.
-  verification: process.env.GOOGLE_SITE_VERIFICATION
-    ? { google: process.env.GOOGLE_SITE_VERIFICATION }
-    : undefined,
+  // Search Console HTML-tag token (public by design). GOOGLE_SITE_VERIFICATION can override it,
+  // but only with a real token: the file name Google offers for the other method is ignored.
+  verification: { google: VERIFICATION_TOKEN },
   robots: {
     index: true,
     follow: true,
