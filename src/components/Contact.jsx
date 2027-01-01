@@ -1,8 +1,7 @@
 import styles from "./Contact.module.css";
 
 const HOURS = [
-  { day: "Monday – Saturday", time: "8:00 AM – 8:00 PM", color: "green" },
-  { day: "Sunday",             time: "9:00 AM – 5:00 PM",  color: "white" },
+  { day: "Monday – Sunday (Every day)", time: "8:00 AM – 8:00 PM", color: "green" },
   { day: "Emergency / Breakdown", time: "Call Anytime",    color: "red"   },
 ];
 
@@ -33,7 +32,7 @@ export default function Contact() {
 
           <ContactItem icon="📍" variant="green" label="Store Address">
             <a
-              href="https://maps.google.com/?q=K2D2+Batteries+Chengalpattu+603308"
+              href="https://maps.google.com/?cid=17983127562110449131"
               target="_blank"
               rel="noopener noreferrer"
               className={styles.valueGreen}
@@ -68,7 +67,7 @@ export default function Contact() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <div className={styles.qrFrame}>
               <img
-                src="https://api.qrserver.com/v1/create-qr-code/?size=170x170&data=https%3A%2F%2Fmaps.google.com%2F%3Fq%3DK2D2%2BBatteries%2BMotor%2BPumps%2BChengalpattu%2B603308&color=000000&bgcolor=ffffff&margin=6"
+                src="https://api.qrserver.com/v1/create-qr-code/?size=170x170&data=https%3A%2F%2Fmaps.google.com%2F%3Fcid%3D17983127562110449131&color=000000&bgcolor=ffffff&margin=6"
                 alt="Google Maps QR Code"
                 width={170}
                 height={170}
@@ -78,7 +77,7 @@ export default function Contact() {
             <span className={styles.qrBrand}>K2D2 Batteries &amp; Motor Pumps</span>
             <div className={styles.qrActions}>
               <a
-                href="https://maps.google.com/?q=K2D2+Batteries+Motor+Pumps+Chengalpattu+603308"
+                href="https://maps.google.com/?cid=17983127562110449131"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-green"
@@ -101,7 +100,7 @@ export default function Contact() {
             <div className={styles.mapHeader}>
               <span>📍 Our Location</span>
               <a
-                href="https://www.openstreetmap.org/?mlat=12.6921&mlon=79.9616&zoom=16"
+                href="https://maps.google.com/?cid=17983127562110449131"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -110,15 +109,15 @@ export default function Contact() {
             </div>
             <iframe
               className={styles.osmFrame}
-              src="https://www.openstreetmap.org/export/embed.html?bbox=79.9516%2C12.6821%2C79.9716%2C12.7021&layer=mapnik&marker=12.6921%2C79.9616"
-              title="K2D2 Location — Chengalpattu"
+              src="https://maps.google.com/maps?q=12.6032579,79.925187&z=17&output=embed"
+              title="K2D2 Batteries and Motor Pumps — Google Map, Chengalpattu"
               loading="lazy"
               allowFullScreen
             />
             <div className={styles.mapFooter}>
               <span>Chengalpattu, Tamil Nadu 603308</span>
               <a
-                href="https://maps.google.com/?q=K2D2+Batteries+Chengalpattu+603308"
+                href="https://maps.google.com/?cid=17983127562110449131"
                 target="_blank"
                 rel="noopener noreferrer"
               >

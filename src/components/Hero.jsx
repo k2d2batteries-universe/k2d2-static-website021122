@@ -21,25 +21,35 @@ export default function Hero() {
         <h1 className={styles.title}>
           ALL KINDS<br />
           OF <span className={styles.green}>BATTERIES</span><br />
-          &amp; MOTOR<br />
-          <span className={styles.red}>PUMPS</span>
+          &amp; WATER<br />
+          <span className={styles.red}>PURIFIERS</span>
         </h1>
 
         <p className={styles.sub}>
-          From automotive to industrial, inverter to UPS — K2D2 stocks every
-          battery you need. Trusted across Chengalpattu for genuine products,
-          honest pricing, and fast service.
+          Car, bike, inverter &amp; UPS batteries, water purifiers, solar and
+          motor pumps — all in Chengalpattu. Genuine products, honest pricing,
+          open every day 8 AM – 8 PM.
         </p>
 
         <div className={styles.actions}>
           <a href="tel:+917200025072" className="btn-green">
             📞 +91 72000 25072
           </a>
-          <a href="mailto:k2d2.batteries@gmail.com" className="btn-red">
-            ✉ Email Us
+          <a
+            href="https://wa.me/917200025072?text=Hi%20K2D2%2C%20I%20need%20help%20with%20a%20battery%20or%20water%20purifier"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-red"
+          >
+            💬 WhatsApp
           </a>
-          <a href="#products" className="btn-outline">
-            View Products →
+          <a
+            href="https://maps.google.com/?cid=17983127562110449131"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-outline"
+          >
+            📍 Get Directions
           </a>
         </div>
 
@@ -56,7 +66,7 @@ export default function Hero() {
           <div className={styles.cardInner}>
             <Image
               src="/logo.png"
-              alt="K2D2 Batteries & Motor Pumps"
+              alt="K2D2 Batteries, Water Purifiers & Motor Pumps logo"
               width={300}
               height={300}
               className={styles.logoBig}

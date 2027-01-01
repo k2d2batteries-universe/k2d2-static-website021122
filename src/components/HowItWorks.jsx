@@ -10,7 +10,7 @@ const STEPS = [
   {
     num: "02",
     title: "We Pick the Right One",
-    desc: "Tell us your vehicle, inverter, or pump model. We recommend the exact battery or pump that fits — no guesswork.",
+    desc: "Tell us your vehicle, inverter, water source or pump model. We recommend the exact battery, purifier or pump that fits — no guesswork.",
     accent: "red",
   },
   {

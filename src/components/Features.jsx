@@ -5,19 +5,19 @@ const FEATURES = [
     icon: "⚡",
     variant: "green",
     title: "Widest Range in Chengalpattu",
-    desc: "500+ battery types and motor pump models in stock. If we don't have it, we source it within 24 hours.",
+    desc: "Batteries, water purifiers, solar and motor pumps in stock. If we don't have it, we source it within 24 hours.",
   },
-  {
-    icon: "🔧",
-    variant: "red",
-    title: "Free Fitting & Installation",
-    desc: "Every purchase includes free installation at our shop or at your doorstep. No hidden charges, ever.",
-  },
+  // {
+  //   icon: "🔧",
+  //   variant: "red",
+  //   title: "Free Fitting & Installation",
+  //   desc: "Every purchase includes free installation at our shop or at your doorstep. No hidden charges, ever.",
+  // },
   {
     icon: "🏆",
     variant: "green",
     title: "All Top Brands Stocked",
-    desc: "Exide, Amaron, Luminous, Okaya, Microtek, SF Sonic — all genuine, all warranted, all under one roof.",
+    desc: "Exide, Amaron, Luminous, Microtek — all genuine, all warranted, all under one roof.",
   },
   {
     icon: "🚗",

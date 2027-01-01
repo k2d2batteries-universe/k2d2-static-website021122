@@ -4,7 +4,7 @@ import styles from "./Footer.module.css";
 
 const PRODUCTS = [
   "Car Batteries", "Bike Batteries", "Inverter Batteries",
-  "Solar Batteries", "Motor Pumps", "Industrial VRLA",
+  "Water Purifiers", "Solar Panels & Batteries", "Motor Pumps",
 ];
 
 const SERVICES = [
@@ -24,12 +24,12 @@ export default function Footer() {
               <span className={styles.logoName}>
                 K<span className={styles.green}>2</span>D<span className={styles.red}>2</span>
               </span>
-              <span className={styles.tagline}>Batteries &amp; Motor Pumps</span>
+              <span className={styles.tagline}>Batteries &amp; Water Purifiers</span>
             </div>
           </Link>
           <p className={styles.about}>
-            Your trusted source for all kinds of batteries and motor pumps in
-            Chengalpattu. Genuine products, best prices, expert service.
+            Your trusted source for batteries, water purifiers, solar and motor
+            pumps in Chengalpattu. Genuine products, best prices, expert service.
           </p>
           <div className={styles.social}>
             <a href="tel:+917200025072" className={styles.socialBtn}>📞 Call</a>
@@ -53,7 +53,7 @@ export default function Footer() {
             <li><a href="tel:+917200025072">📞 +91 72000 25072</a></li>
             <li><a href="mailto:k2d2.batteries@gmail.com">✉ k2d2.batteries@gmail.com</a></li>
             <li>
-              <a href="https://maps.google.com/?q=K2D2+Batteries+Chengalpattu" target="_blank" rel="noopener noreferrer">
+              <a href="https://maps.google.com/?cid=17983127562110449131" target="_blank" rel="noopener noreferrer">
                 📍 Chengalpattu — 603308, Tamil Nadu
               </a>
             </li>
@@ -67,7 +67,7 @@ export default function Footer() {
       </div>
 
       <div className={styles.bottom}>
-        <p>© 2025 K2D2 Batteries &amp; Motor Pumps · Chengalpattu 603308 · All rights reserved.</p>
+        <p>© 2027 K2D2 Batteries, Water Purifiers &amp; Motor Pumps · Chengalpattu 603308 · All rights reserved.</p>
         <div className={styles.links}>
           <a href="#">Privacy</a>
           <a href="#">Terms</a>

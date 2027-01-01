@@ -2,9 +2,10 @@
 import styles from "./Ticker.module.css";
 
 const ITEMS = [
-  "Car Batteries", "Inverter Batteries", "UPS Batteries",
-  "Motor Pumps", "Solar Batteries", "Bike Batteries",
-  "Industrial Batteries", "E-Vehicle Batteries",
+  "Car Batteries", "Inverter Batteries", "Water Purifiers",
+  "UPS Batteries", "Bike Batteries", "RO + UV Purifiers",
+  "Solar Panels & Batteries", "Motor Pumps",
+  "E-Vehicle Batteries", "Industrial Batteries",
 ];
 
 export default function Ticker() {

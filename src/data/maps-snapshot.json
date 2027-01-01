@@ -1,0 +1,63 @@
+{
+  "_note": "Record of the Google Maps listing, captured 2027-01-01. Used as the fallback when the live Places API is unavailable. Refresh with: npm run maps:refresh",
+  "source": "snapshot",
+  "capturedAt": "2027-01-01",
+  "name": "K2D2 Batteries and Motor pumps",
+  "category": "Battery Store",
+  "rating": 4.8,
+  "reviewCount": 26,
+  "address": "Plot No 13, Phase 2, Anand Nagar, Kolambakkam, Palayanur, Tamil Nadu 603308",
+  "phone": "+91 72000 25072",
+  "plusCode": "JW3G+83 Kolambakkam, Tamil Nadu",
+  "mapsUrl": "https://maps.google.com/?cid=17983127562110449131",
+  "reviewUrl": "https://maps.google.com/?cid=17983127562110449131",
+  "reviews": [
+    {
+      "author": "Sasikumar Thiyagarajan",
+      "meta": "Local Guide",
+      "rating": 5,
+      "when": "4 months ago",
+      "text": "High quality products. Extremely good service",
+      "ownerReply": "Thanks for your support 🙏"
+    },
+    {
+      "author": "Jeevath Kumar",
+      "meta": "",
+      "rating": 5,
+      "when": "4 months ago",
+      "text": "Battery best service.\n24/7 call me service\n24/7 door Delivery\nBike battery fitting",
+      "ownerReply": "Thanks for the support!"
+    },
+    {
+      "author": "VIJAY JACK",
+      "meta": "",
+      "rating": 5,
+      "when": "5 months ago",
+      "text": "Best shop compared with other shops. Lowest price and customer handling with politely.",
+      "ownerReply": "Thanks for your support 🙏"
+    },
+    {
+      "author": "Pushpa Sadeeshkumar",
+      "meta": "",
+      "rating": 5,
+      "when": "5 months ago",
+      "text": "Good quality. Comfortable prize. Customer handling is very nice.",
+      "ownerReply": "Thanks for your kind support 🙏"
+    },
+    {
+      "author": "priyaa",
+      "meta": "",
+      "rating": 4,
+      "when": "a month ago",
+      "text": "Very good and excellent cooperation to service the customer",
+      "ownerReply": ""
+    }
+  ],
+  "photos": [
+    { "src": "/maps/storefront.jpg", "width": 1000, "height": 449, "alt": "K2D2 Batteries shop front, Kolambakkam", "credit": "Google Maps listing" },
+    { "src": "/maps/interior-stock.jpg", "width": 800, "height": 1782, "alt": "Inside K2D2: Exide, Amaron and Microtek batteries, inverters and RO water purifiers on the shelves", "credit": "Google Maps listing" },
+    { "src": "/maps/storefront-night.jpg", "width": 1000, "height": 449, "alt": "K2D2 Batteries shop front at night with lights", "credit": "Google Maps listing" },
+    { "src": "/maps/window-sign.jpg", "width": 1000, "height": 562, "alt": "K2D2 Batteries shop window with phone number 7200025072", "credit": "Google Maps listing" },
+    { "src": "/maps/interior-shelves.jpg", "width": 720, "height": 1600, "alt": "Exide and Amaron car and bike batteries on shelves at K2D2", "credit": "Google Maps listing" }
+  ]
+}

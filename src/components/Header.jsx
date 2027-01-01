@@ -49,12 +49,12 @@ export default function Header() {
           className={styles.logoImg}
           priority
         />
-        <div className={styles.logoText}>
+        {/* <div className={styles.logoText}>
           <span className={styles.logoName}>
             K<span className={styles.green}>2</span>D<span className={styles.red}>2</span>
           </span>
-          <span className={styles.tagline}>Batteries &amp; Motor Pumps</span>
-        </div>
+          <span className={styles.tagline}>Batteries &amp; Water Purifiers</span>
+        </div> */}
       </Link>
 
       {/* Desktop nav */}

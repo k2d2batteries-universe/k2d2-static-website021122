@@ -1,35 +1,33 @@
-import Header from "@/src/components/Header";
-import Hero from "@/src/components/Hero";
-import Ticker from "@/src/components/Ticker";
-import HowItWorks from "@/src/components/HowItWorks";
-import Brands from "@/src/components/Brands";
-import Products from "@/src/components/Products";
-import Features from "@/src/components/Features";
-import AdBanner from "@/src/components/AdBanner";
-import Testimonials from "@/src/components/Testimonials";
-import Contact from "@/src/components/Contact";
-import Footer from "@/src/components/Footer";
-import ScrollReveal from "@/src/components/ScrollReveal";
-import FloatingCTA from "@/src/components/FloatingCTA";
+import SiteHeader from "@/src/ui/SiteHeader";
+import Hero from "@/src/ui/Hero";
+import Products from "@/src/ui/Products";
+import Gallery from "@/src/ui/Gallery";
+import Reviews from "@/src/ui/Reviews";
+import Nearby from "@/src/ui/Nearby";
+import Visit from "@/src/ui/Visit";
+import Faq from "@/src/ui/Faq";
+import SiteFooter from "@/src/ui/SiteFooter";
+import { getMapsData } from "@/src/lib/maps";
 
-export default function Home() {
+// Rebuild this page in the background at most every 6 hours, so new Google Maps
+// photos and reviews appear on the site by themselves.
+export const revalidate = 21600;
+
+export default async function Home() {
+  const maps = await getMapsData();
   return (
     <>
-      <Header />
+      <SiteHeader />
       <main>
-        <Hero />
-        <Ticker />
-        <HowItWorks />
-        <Brands />
+        <Hero maps={maps} />
         <Products />
-        <Features />
-        <AdBanner />
-        <Testimonials />
-        <Contact />
+        <Gallery maps={maps} />
+        <Reviews maps={maps} />
+        <Nearby />
+        <Visit />
+        <Faq />
       </main>
-      <Footer />
-      <ScrollReveal />
-      <FloatingCTA />
+      <SiteFooter />
     </>
   );
 }

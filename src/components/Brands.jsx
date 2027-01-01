@@ -4,9 +4,7 @@ const BRANDS = [
   { name: "Exide",    note: "Automotive & Industrial", accent: "green" },
   { name: "Amaron",  note: "Automotive & Inverter",   accent: "amber" },
   { name: "Luminous", note: "Inverter & Solar",       accent: "green" },
-  { name: "Okaya",   note: "Inverter & E-Vehicle",    accent: "amber" },
   { name: "Microtek", note: "UPS & Inverter",         accent: "green" },
-  { name: "SF Sonic", note: "Automotive",             accent: "amber" },
 ];
 
 // Tripled for seamless infinite marquee
