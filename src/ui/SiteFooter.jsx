@@ -1,7 +1,10 @@
 import { BUSINESS, whatsapp } from "../data/business";
+import { getCopy } from "../data/copy";
 import { PhoneIcon, ChatIcon, PinIcon } from "./Icons";
 
-export default function SiteFooter() {
+export default function SiteFooter({ lang = "en" }) {
+  const t = getCopy(lang);
+  const f = t.footer;
   return (
     <>
       <footer className="ftr">
@@ -9,36 +12,36 @@ export default function SiteFooter() {
           <div className="ftr__grid">
             <div>
               <h3>K2D2 Batteries</h3>
-              <p>Batteries, RO water purifiers, solar systems and motor pumps in Kolambakkam, Chengalpattu.</p>
+              <p>{f.about}</p>
             </div>
             <div>
-              <h3>Address</h3>
+              <h3>{f.addressH}</h3>
               <ul>
-                {BUSINESS.addressLines.map((l) => <li key={l}>{l}</li>)}
-                <li>Open every day, {BUSINESS.hours}</li>
+                {t.visit.addressLines.map((l) => <li key={l}>{l}</li>)}
+                <li>{f.openLine(BUSINESS.hours)}</li>
               </ul>
             </div>
             <div>
-              <h3>Contact</h3>
+              <h3>{f.contactH}</h3>
               <ul>
                 <li><a href={`tel:${BUSINESS.phoneTel}`}>{BUSINESS.phoneDisplay}</a></li>
-                <li><a href={whatsapp("Hi K2D2")} target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+                <li><a href={whatsapp(f.waMsg)} target="_blank" rel="noopener noreferrer">{f.waLabel}</a></li>
                 <li><a href={`mailto:${BUSINESS.email}`}>{BUSINESS.email}</a></li>
-                <li><a href={BUSINESS.mapsUrl} target="_blank" rel="noopener noreferrer">Google Maps listing</a></li>
+                <li><a href={BUSINESS.mapsUrl} target="_blank" rel="noopener noreferrer">{f.mapsLabel}</a></li>
               </ul>
             </div>
           </div>
           <div className="ftr__bottom">
-            <span>© 2027 K2D2 Batteries &amp; Motor Pumps, Chengalpattu 603308. All rights reserved.</span>
-            <span>Reviews and photos are from our Google Maps listing.</span>
+            <span>{f.copyright}</span>
+            <span>{f.credit}</span>
           </div>
         </div>
       </footer>
 
-      <nav className="bar" aria-label="Quick actions">
-        <a href={`tel:${BUSINESS.phoneTel}`} className="btn btn--green"><PhoneIcon /> Call</a>
-        <a href={whatsapp("Hi K2D2, I need help with a battery or water purifier.")} target="_blank" rel="noopener noreferrer" className="btn"><ChatIcon /> WhatsApp</a>
-        <a href={BUSINESS.mapsUrl} target="_blank" rel="noopener noreferrer" className="btn"><PinIcon /> Directions</a>
+      <nav className="bar" aria-label={t.quickActions}>
+        <a href={`tel:${BUSINESS.phoneTel}`} className="btn btn--green"><PhoneIcon /> {t.call}</a>
+        <a href={whatsapp(t.hero.waMessage)} target="_blank" rel="noopener noreferrer" className="btn"><ChatIcon /> {t.whatsapp}</a>
+        <a href={BUSINESS.mapsUrl} target="_blank" rel="noopener noreferrer" className="btn"><PinIcon /> {t.directions}</a>
       </nav>
     </>
   );

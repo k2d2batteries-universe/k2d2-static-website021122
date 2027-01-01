@@ -1,15 +1,17 @@
 import Image from "next/image";
 import { BUSINESS } from "../data/business";
+import { getCopy } from "../data/copy";
 
 // Photos come from the Google Maps listing (live via the Places API when a key is
 // set, otherwise the saved record). Upload on Maps and it shows up here.
-export default function Gallery({ maps }) {
+export default function Gallery({ maps, lang = "en" }) {
+  const g = getCopy(lang).gallery;
   const photos = maps.photos || [];
   if (!photos.length) return null;
   return (
     <section className="section" id="photos">
       <div className="wrap">
-        <h2 className="h2">Photos of the shop</h2>
+        <h2 className="h2">{g.h2}</h2>
         <div className="photos">
           {photos.map((p) => (
             <figure key={p.src}>
@@ -18,7 +20,7 @@ export default function Gallery({ maps }) {
           ))}
         </div>
         <p className="note">
-          Photos from our <a href={maps.mapsUrl || BUSINESS.mapsUrl} target="_blank" rel="noopener noreferrer">Google Maps listing</a>.
+          {g.before}<a href={maps.mapsUrl || BUSINESS.mapsUrl} target="_blank" rel="noopener noreferrer">{g.link}</a>{g.after}
         </p>
       </div>
     </section>
