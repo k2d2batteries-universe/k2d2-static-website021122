@@ -168,7 +168,7 @@ export const COPY = {
     switchTitle: "Read in English",
     switchLang: "en",
     brandSub: "கொளம்பாக்கம், செங்கல்பட்டு",
-    nav: { products: "பொருட்கள்", photos: "படங்கள்", reviews: "விமர்சனங்கள்", nearby: "அருகில் உள்ள ஊர்கள்", visit: "கடைக்கு வர", faq: "கேள்விகள்" },
+    nav: { products: "பொருட்கள்", photos: "படங்கள்", reviews: "விமர்சனங்கள்", nearby: "அருகிலுள்ள ஊர்கள்", visit: "முகவரி", faq: "கேள்விகள்" },
     call: "அழைக்க",
     whatsapp: "வாட்ஸ்அப்",
     directions: "வழி காட்டு",

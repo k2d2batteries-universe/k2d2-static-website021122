@@ -226,3 +226,13 @@ a { color: var(--green-dark); }
 .near th:last-child { white-space: normal; min-width: 7.5rem; }
 .near td:last-child { width: 1%; }
 @media (max-width: 520px) { .near th, .near td { padding: 10px 12px; } }
+
+/* ───────── Header on desktop: never let long labels wrap or collide ───────── */
+.nav a, .brand__sub, .brand__name { white-space: nowrap; }
+.hdr__in > .brand { flex-shrink: 0; }
+.hdr__end { flex-shrink: 0; }
+/* Tamil labels are longer: show the menu only when there is room, otherwise the
+   page still works through the language switch, Call button and scrolling. */
+.page--ta .nav { display: none; gap: 18px; font-size: 0.95rem; }
+@media (min-width: 1120px) { .page--ta .nav { display: flex; } }
+@media (max-width: 1299px) { .page--ta .brand__sub { display: none; } }
